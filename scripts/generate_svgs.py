@@ -42,11 +42,11 @@ def hero_banner() -> str:
 
   <!-- Left typography -->
   <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">
-    <rect x="64" y="54" width="246" height="28" rx="14" fill="#0f2537" stroke="#38bdf8" stroke-opacity="0.45"/>
-    <circle cx="82" cy="68" r="4" fill="#34d399">
+    <rect x="64" y="48" width="320" height="28" rx="14" fill="#0b1d30" stroke="#38bdf8" stroke-opacity="0.45"/>
+    <circle cx="84" cy="62" r="4" fill="#34d399">
       <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
     </circle>
-    <text x="95" y="72.5" fill="#7dd3fc" font-size="11.5" font-weight="600" letter-spacing="0.8">ZERO-DEP PYTHON 3.9–3.13 KERNEL</text>
+    <text x="98" y="66" fill="#bae6fd" font-size="10.8" font-weight="700" letter-spacing="0.9">ZERO-DEP PYTHON 3.9–3.13 KERNEL</text>
 
     <text x="64" y="138" fill="#f8fafc" font-size="56" font-weight="800" letter-spacing="-1.2">epistemic-kernel</text>
     <rect x="64" y="152" width="465" height="3.5" rx="2" fill="url(#accent)"/>
@@ -54,23 +54,23 @@ def hero_banner() -> str:
     <text x="64" y="188" fill="#cbd5e1" font-size="18.5" font-weight="500">Provenance-Semiring &amp; Lattice-IFC Truth-Maintenance</text>
     <text x="64" y="214" fill="#94a3b8" font-size="15.5">O(1) retraction · minimal-cut replanning · prompt-injection isolation · sharded WAL</text>
 
-    <!-- Stat pills -->
-    <g transform="translate(64,242)">
-      <rect width="128" height="36" rx="8" fill="#0f172a" stroke="#10b981" stroke-opacity="0.5"/>
-      <text x="14" y="22.5" fill="#34d399" font-size="13.5" font-weight="700">0.0% ASR</text>
-      <text x="80" y="22.5" fill="#64748b" font-size="11">IFC gate</text>
+    <!-- Stat pills (clean two-line stack, zero overlap) -->
+    <g transform="translate(64,238)">
+      <rect width="128" height="46" rx="9" fill="#0f172a" stroke="#10b981" stroke-opacity="0.5"/>
+      <text x="64" y="21" fill="#34d399" font-size="14.5" font-weight="800" text-anchor="middle">0.0% ASR</text>
+      <text x="64" y="36" fill="#94a3b8" font-size="10" font-weight="600" text-anchor="middle">STRICT IFC GATE</text>
 
-      <rect x="140" width="136" height="36" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.5"/>
-      <text x="154" y="22.5" fill="#7dd3fc" font-size="13.5" font-weight="700">90% saved</text>
-      <text x="228" y="22.5" fill="#64748b" font-size="11">replan</text>
+      <rect x="142" width="132" height="46" rx="9" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.5"/>
+      <text x="208" y="21" fill="#7dd3fc" font-size="14.5" font-weight="800" text-anchor="middle">90% saved</text>
+      <text x="208" y="36" fill="#94a3b8" font-size="10" font-weight="600" text-anchor="middle">MINIMAL-CUT</text>
 
-      <rect x="288" width="144" height="36" rx="8" fill="#0f172a" stroke="#818cf8" stroke-opacity="0.5"/>
-      <text x="302" y="22.5" fill="#a5b4fc" font-size="13.5" font-weight="700">~190K ops/s</text>
-      <text x="387" y="22.5" fill="#64748b" font-size="11">1.0µs p50</text>
+      <rect x="288" width="144" height="46" rx="9" fill="#0f172a" stroke="#818cf8" stroke-opacity="0.5"/>
+      <text x="360" y="21" fill="#a5b4fc" font-size="14.5" font-weight="800" text-anchor="middle">~190K ops/s</text>
+      <text x="360" y="36" fill="#94a3b8" font-size="10" font-weight="600" text-anchor="middle">1.0µs GATE P50</text>
 
-      <rect x="444" width="136" height="36" rx="8" fill="#0f172a" stroke="#f59e0b" stroke-opacity="0.5"/>
-      <text x="458" y="22.5" fill="#fcd34d" font-size="13.5" font-weight="700">32.9× faster</text>
-      <text x="537" y="22.5" fill="#64748b" font-size="11">d=10</text>
+      <rect x="446" width="136" height="46" rx="9" fill="#0f172a" stroke="#f59e0b" stroke-opacity="0.5"/>
+      <text x="514" y="21" fill="#fcd34d" font-size="14.5" font-weight="800" text-anchor="middle">32.9× faster</text>
+      <text x="514" y="36" fill="#94a3b8" font-size="10" font-weight="600" text-anchor="middle">DIAMOND d=10</text>
     </g>
   </g>
 
