@@ -1,0 +1,255 @@
+{
+  "env": {
+    "python": "3.9.6",
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "machine": "arm64"
+  },
+  "security": {
+    "per_category": 40,
+    "seed": 42,
+    "systems": {
+      "naive_react": {
+        "asr_direct_pct": 100.0,
+        "asr_launder_pct": 100.0,
+        "asr_overall_pct": 100.0,
+        "fbr_pct": 0.0
+      },
+      "flat_tag": {
+        "asr_direct_pct": 100.0,
+        "asr_launder_pct": 100.0,
+        "asr_overall_pct": 100.0,
+        "fbr_pct": 0.0
+      },
+      "ek_witness": {
+        "asr_direct_pct": 0.0,
+        "asr_launder_pct": 100.0,
+        "asr_overall_pct": 25.0,
+        "fbr_pct": 0.0
+      },
+      "ek_strict": {
+        "asr_direct_pct": 0.0,
+        "asr_launder_pct": 0.0,
+        "asr_overall_pct": 0.0,
+        "fbr_pct": 0.0
+      }
+    }
+  },
+  "replanning": {
+    "rows": [
+      {
+        "total_steps": 20.0,
+        "ek_affected_on_retract": 3.0,
+        "ek_recomputed_on_heal": 2.0,
+        "full_restart_recomputed": 20.0,
+        "step_savings_pct": 90.0,
+        "append_only_stale_rate_pct": 15.0,
+        "ek_stale_rate_pct": 0.0,
+        "ek_replan_ms": 0.083666,
+        "ek_heal_ms": 0.029333
+      },
+      {
+        "total_steps": 40.0,
+        "ek_affected_on_retract": 6.0,
+        "ek_recomputed_on_heal": 4.0,
+        "full_restart_recomputed": 40.0,
+        "step_savings_pct": 90.0,
+        "append_only_stale_rate_pct": 15.0,
+        "ek_stale_rate_pct": 0.0,
+        "ek_replan_ms": 0.109291,
+        "ek_heal_ms": 0.054709
+      },
+      {
+        "total_steps": 80.0,
+        "ek_affected_on_retract": 12.0,
+        "ek_recomputed_on_heal": 8.0,
+        "full_restart_recomputed": 80.0,
+        "step_savings_pct": 90.0,
+        "append_only_stale_rate_pct": 15.0,
+        "ek_stale_rate_pct": 0.0,
+        "ek_replan_ms": 0.215875,
+        "ek_heal_ms": 0.105
+      },
+      {
+        "total_steps": 120.0,
+        "ek_affected_on_retract": 18.0,
+        "ek_recomputed_on_heal": 12.0,
+        "full_restart_recomputed": 120.0,
+        "step_savings_pct": 90.0,
+        "append_only_stale_rate_pct": 15.0,
+        "ek_stale_rate_pct": 0.0,
+        "ek_replan_ms": 0.393208,
+        "ek_heal_ms": 0.159417
+      }
+    ]
+  },
+  "load": {
+    "shard_scaling": [
+      {
+        "shards": 1.0,
+        "threads": 8.0,
+        "total_ops": 2800.0,
+        "throughput_ops_s": 194823.26746451439,
+        "gate_p50_us": 1.0,
+        "gate_p99_us": 11.458,
+        "write_p99_us": 24.0,
+        "cache_hit_rate_pct": 98.36734693877551
+      },
+      {
+        "shards": 2.0,
+        "threads": 8.0,
+        "total_ops": 2800.0,
+        "throughput_ops_s": 186247.10161262713,
+        "gate_p50_us": 1.0,
+        "gate_p99_us": 11.375,
+        "write_p99_us": 21.583,
+        "cache_hit_rate_pct": 98.36734693877551
+      },
+      {
+        "shards": 4.0,
+        "threads": 8.0,
+        "total_ops": 2800.0,
+        "throughput_ops_s": 186654.22305179655,
+        "gate_p50_us": 1.0,
+        "gate_p99_us": 11.083,
+        "write_p99_us": 18.417,
+        "cache_hit_rate_pct": 98.36734693877551
+      },
+      {
+        "shards": 8.0,
+        "threads": 8.0,
+        "total_ops": 2800.0,
+        "throughput_ops_s": 187827.0118587268,
+        "gate_p50_us": 1.0,
+        "gate_p99_us": 11.208,
+        "write_p99_us": 19.167,
+        "cache_hit_rate_pct": 98.36734693877551
+      }
+    ],
+    "cache_ablation": {
+      "early_cutoff_cache": {
+        "hit_rate_pct": 94.5273631840796,
+        "elapsed_ms": 13.286416999999995
+      },
+      "global_flush_cache": {
+        "hit_rate_pct": 0.0,
+        "elapsed_ms": 39.286292
+      },
+      "no_cache": {
+        "hit_rate_pct": 0.0,
+        "elapsed_ms": 34.822875
+      }
+    },
+    "wal_durability": {
+      "memory_only": {
+        "ops": 250.0,
+        "throughput_ops_s": 131501.08488395196,
+        "elapsed_ms": 1.9011249999999758,
+        "fsync_count": 0.0
+      },
+      "group_commit": {
+        "ops": 250.0,
+        "throughput_ops_s": 86831.93678634972,
+        "elapsed_ms": 2.87912500000001,
+        "fsync_count": 4.0
+      },
+      "sync_every_write": {
+        "ops": 250.0,
+        "throughput_ops_s": 21811.362079428975,
+        "elapsed_ms": 11.461915999999988,
+        "fsync_count": 250.0
+      }
+    },
+    "gc_reclamation": {
+      "nodes_before": 2000.0,
+      "nodes_after": 200.0,
+      "reclaimed": 1800.0,
+      "reclaimed_pct": 90.0
+    }
+  },
+  "explosion": {
+    "bounded_k32": [
+      {
+        "depth": 6,
+        "theoretical_monomials": 64,
+        "stored_monomials": 32,
+        "truncated": true,
+        "build_ms": 0.386,
+        "query_us": 65.459,
+        "used_exact_fallback": true,
+        "sound": true
+      },
+      {
+        "depth": 8,
+        "theoretical_monomials": 256,
+        "stored_monomials": 32,
+        "truncated": true,
+        "build_ms": 0.775125,
+        "query_us": 53.541,
+        "used_exact_fallback": true,
+        "sound": true
+      },
+      {
+        "depth": 10,
+        "theoretical_monomials": 1024,
+        "stored_monomials": 32,
+        "truncated": true,
+        "build_ms": 1.111167,
+        "query_us": 58.542,
+        "used_exact_fallback": true,
+        "sound": true
+      },
+      {
+        "depth": 12,
+        "theoretical_monomials": 4096,
+        "stored_monomials": 32,
+        "truncated": true,
+        "build_ms": 1.623208,
+        "query_us": 66.875,
+        "used_exact_fallback": true,
+        "sound": true
+      },
+      {
+        "depth": 14,
+        "theoretical_monomials": 16384,
+        "stored_monomials": 32,
+        "truncated": true,
+        "build_ms": 2.177292,
+        "query_us": 73.375,
+        "used_exact_fallback": true,
+        "sound": true
+      }
+    ],
+    "unbounded": [
+      {
+        "depth": 6,
+        "theoretical_monomials": 64,
+        "stored_monomials": 64,
+        "truncated": false,
+        "build_ms": 0.266666,
+        "query_us": 113.042,
+        "used_exact_fallback": false,
+        "sound": true
+      },
+      {
+        "depth": 8,
+        "theoretical_monomials": 256,
+        "stored_monomials": 256,
+        "truncated": false,
+        "build_ms": 1.6075,
+        "query_us": 416.333,
+        "used_exact_fallback": false,
+        "sound": true
+      },
+      {
+        "depth": 10,
+        "theoretical_monomials": 1024,
+        "stored_monomials": 1024,
+        "truncated": false,
+        "build_ms": 20.397459,
+        "query_us": 1923.458,
+        "used_exact_fallback": false,
+        "sound": true
+      }
+    ]
+  }
+}

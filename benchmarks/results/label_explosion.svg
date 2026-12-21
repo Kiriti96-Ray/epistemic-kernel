@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="360" viewBox="0 0 760 360" style="font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif; background:#0f172a; border-radius:12px;">
+<text x="76" y="30" fill="#f8fafc" font-size="16" font-weight="700">Adversarial Diamond DAG Build Time (2^d Monomials)</text>
+<text x="76" y="49" fill="#94a3b8" font-size="12">Bounded-K (K=32) with exact graph fallback stays sub-millisecond vs exponential unbounded ATMS</text>
+<line x1="76" y1="288.0" x2="730" y2="288.0" stroke="#1e293b" stroke-width="1"/>
+<text x="66" y="292.0" fill="#94a3b8" font-size="11" text-anchor="end">0.00</text>
+<line x1="76" y1="245.2" x2="730" y2="245.2" stroke="#1e293b" stroke-width="1"/>
+<text x="66" y="249.2" fill="#94a3b8" font-size="11" text-anchor="end">4.69</text>
+<line x1="76" y1="202.4" x2="730" y2="202.4" stroke="#1e293b" stroke-width="1"/>
+<text x="66" y="206.4" fill="#94a3b8" font-size="11" text-anchor="end">9.38</text>
+<line x1="76" y1="159.6" x2="730" y2="159.6" stroke="#1e293b" stroke-width="1"/>
+<text x="66" y="163.6" fill="#94a3b8" font-size="11" text-anchor="end">14.07</text>
+<line x1="76" y1="116.8" x2="730" y2="116.8" stroke="#1e293b" stroke-width="1"/>
+<text x="66" y="120.8" fill="#94a3b8" font-size="11" text-anchor="end">18.77</text>
+<line x1="76" y1="74.0" x2="730" y2="74.0" stroke="#1e293b" stroke-width="1"/>
+<text x="66" y="78.0" fill="#94a3b8" font-size="11" text-anchor="end">23.46</text>
+<text x="20" y="181.0" fill="#94a3b8" font-size="11" text-anchor="middle" transform="rotate(-90 20 181.0)">Build Time (ms)</text>
+<text x="76.0" y="310" fill="#cbd5e1" font-size="11" text-anchor="middle">d=6</text>
+<text x="239.5" y="310" fill="#cbd5e1" font-size="11" text-anchor="middle">d=8</text>
+<text x="403.0" y="310" fill="#cbd5e1" font-size="11" text-anchor="middle">d=10</text>
+<text x="566.5" y="310" fill="#cbd5e1" font-size="11" text-anchor="middle">d=12</text>
+<text x="730.0" y="310" fill="#cbd5e1" font-size="11" text-anchor="middle">d=14</text>
+<polyline fill="none" stroke="#10b981" stroke-width="2.5" points="76.0,284.5 239.5,280.9 403.0,277.9 566.5,273.2 730.0,268.1"/>
+<circle cx="76.0" cy="284.5" r="4" fill="#10b981"/>
+<circle cx="239.5" cy="280.9" r="4" fill="#10b981"/>
+<circle cx="403.0" cy="277.9" r="4" fill="#10b981"/>
+<circle cx="566.5" cy="273.2" r="4" fill="#10b981"/>
+<circle cx="730.0" cy="268.1" r="4" fill="#10b981"/>
+<polyline fill="none" stroke="#ef4444" stroke-width="2.5" points="76.0,285.6 239.5,273.3 403.0,101.9"/>
+<circle cx="76.0" cy="285.6" r="4" fill="#ef4444"/>
+<circle cx="239.5" cy="273.3" r="4" fill="#ef4444"/>
+<circle cx="403.0" cy="101.9" r="4" fill="#ef4444"/>
+<rect x="76" y="329" width="11" height="11" rx="2" fill="#10b981"/>
+<text x="92" y="338" fill="#cbd5e1" font-size="11">Bounded-K (K=32)</text>
+<rect x="208.8" y="329" width="11" height="11" rx="2" fill="#ef4444"/>
+<text x="224.8" y="338" fill="#cbd5e1" font-size="11">Unbounded ATMS (d&lt;=10)</text>
+</svg>

@@ -1,0 +1,32 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.9", "3.10", "3.11", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Run unit, property, security, WAL, concurrency & HTTP tests
+        run: python -m unittest discover -s tests -v
+      - name: Run examples
+        env:
+          PYTHONPATH: .
+        run: |
+          python examples/01_prompt_injection_defense.py
+          python examples/02_surgical_replanning.py
+          python examples/03_sharded_swarm_gateway.py
+      - name: Smoke-check CLI demo
+        run: python -m epistemic_kernel demo
+      - name: Run benchmark suite (Python 3.12)
+        if: matrix.python-version == '3.12'
+        run: python -m benchmarks.suite
