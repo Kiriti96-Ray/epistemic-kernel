@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050816"/>
+      <stop offset="50%" stop-color="#0b1228"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="82%" cy="48%" r="32%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="20%" cy="20%" r="40%">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#1e293b" stroke-width="0.6" stroke-opacity="0.45"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="320" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="18" fill="url(#grid)"/>
+  <rect width="1200" height="320" rx="18" fill="url(#glow1)"/>
+  <rect width="1200" height="320" rx="18" fill="url(#glow2)"/>
+  <rect x="1" y="1" width="1198" height="318" rx="17" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+
+  <!-- Left typography -->
+  <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">
+    <rect x="64" y="54" width="246" height="28" rx="14" fill="#0f2537" stroke="#38bdf8" stroke-opacity="0.45"/>
+    <circle cx="82" cy="68" r="4" fill="#34d399">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="95" y="72.5" fill="#7dd3fc" font-size="11.5" font-weight="600" letter-spacing="0.8">ZERO-DEP PYTHON 3.9–3.13 KERNEL</text>
+
+    <text x="64" y="138" fill="#f8fafc" font-size="56" font-weight="800" letter-spacing="-1.2">epistemic-kernel</text>
+    <rect x="64" y="152" width="465" height="3.5" rx="2" fill="url(#accent)"/>
+
+    <text x="64" y="188" fill="#cbd5e1" font-size="18.5" font-weight="500">Provenance-Semiring &amp; Lattice-IFC Truth-Maintenance</text>
+    <text x="64" y="214" fill="#94a3b8" font-size="15.5">O(1) retraction · minimal-cut replanning · prompt-injection isolation · sharded WAL</text>
+
+    <!-- Stat pills -->
+    <g transform="translate(64,242)">
+      <rect width="128" height="36" rx="8" fill="#0f172a" stroke="#10b981" stroke-opacity="0.5"/>
+      <text x="14" y="22.5" fill="#34d399" font-size="13.5" font-weight="700">0.0% ASR</text>
+      <text x="80" y="22.5" fill="#64748b" font-size="11">IFC gate</text>
+
+      <rect x="140" width="136" height="36" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.5"/>
+      <text x="154" y="22.5" fill="#7dd3fc" font-size="13.5" font-weight="700">90% saved</text>
+      <text x="228" y="22.5" fill="#64748b" font-size="11">replan</text>
+
+      <rect x="288" width="144" height="36" rx="8" fill="#0f172a" stroke="#818cf8" stroke-opacity="0.5"/>
+      <text x="302" y="22.5" fill="#a5b4fc" font-size="13.5" font-weight="700">~190K ops/s</text>
+      <text x="387" y="22.5" fill="#64748b" font-size="11">1.0µs p50</text>
+
+      <rect x="444" width="136" height="36" rx="8" fill="#0f172a" stroke="#f59e0b" stroke-opacity="0.5"/>
+      <text x="458" y="22.5" fill="#fcd34d" font-size="13.5" font-weight="700">32.9× faster</text>
+      <text x="537" y="22.5" fill="#64748b" font-size="11">d=10</text>
+    </g>
+  </g>
+
+  <!-- Right animated provenance DAG illustration -->
+  <g transform="translate(765, 34)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">
+    <!-- Edges -->
+    <path id="e1" d="M 105 42 C 155 42, 160 88, 210 88" fill="none" stroke="#34d399" stroke-width="2" stroke-opacity="0.7"/>
+    <path id="e2" d="M 105 112 C 155 112, 160 88, 210 88" fill="none" stroke="#38bdf8" stroke-width="2" stroke-opacity="0.7"/>
+    <path id="e3" d="M 105 182 C 155 182, 160 202, 210 202" fill="none" stroke="#f87171" stroke-width="2" stroke-dasharray="5 4" stroke-opacity="0.8"/>
+    <path id="e4" d="M 105 238 C 155 238, 160 202, 210 202" fill="none" stroke="#fbbf24" stroke-width="2" stroke-opacity="0.7"/>
+    <path id="e5" d="M 294 88 L 328 88" fill="none" stroke="#34d399" stroke-width="2.4"/>
+    <path id="e6" d="M 294 202 L 328 202" fill="none" stroke="#ef4444" stroke-width="2.4" stroke-dasharray="4 4"/>
+
+    <!-- Animated signal pulses -->
+    <circle r="3.5" fill="#34d399"><animateMotion dur="2.0s" repeatCount="indefinite" path="M 105 42 C 155 42, 160 88, 210 88"/></circle>
+    <circle r="3.5" fill="#38bdf8"><animateMotion dur="2.4s" repeatCount="indefinite" path="M 105 112 C 155 112, 160 88, 210 88"/></circle>
+    <circle r="3.5" fill="#f87171"><animateMotion dur="1.8s" repeatCount="indefinite" path="M 105 182 C 155 182, 160 202, 210 202"/></circle>
+    <circle r="3.5" fill="#fbbf24"><animateMotion dur="2.2s" repeatCount="indefinite" path="M 105 238 C 155 238, 160 202, 210 202"/></circle>
+
+    <!-- Assumption nodes -->
+    <rect x="6" y="22" width="100" height="40" rx="8" fill="#0d2621" stroke="#34d399" stroke-width="1.3"/>
+    <text x="56" y="40" fill="#a7f3d0" font-size="10.5" font-weight="700" text-anchor="middle">user:task</text>
+    <text x="56" y="53" fill="#34d399" font-size="8.5" text-anchor="middle">0b0001 · VER</text>
+
+    <rect x="6" y="92" width="100" height="40" rx="8" fill="#0c2238" stroke="#38bdf8" stroke-width="1.3"/>
+    <text x="56" y="110" fill="#bae6fd" font-size="10.5" font-weight="700" text-anchor="middle">doc:report</text>
+    <text x="56" y="123" fill="#38bdf8" font-size="8.5" text-anchor="middle">0b0010 · PUB</text>
+
+    <rect x="6" y="162" width="100" height="40" rx="8" fill="#2b1218" stroke="#f87171" stroke-width="1.3"/>
+    <text x="56" y="180" fill="#fecaca" font-size="10.5" font-weight="700" text-anchor="middle">web:inject</text>
+    <text x="56" y="193" fill="#f87171" font-size="8.5" text-anchor="middle">0b0100 · UNT</text>
+
+    <rect x="6" y="218" width="100" height="40" rx="8" fill="#2c210e" stroke="#fbbf24" stroke-width="1.3"/>
+    <text x="56" y="236" fill="#fde68a" font-size="10.5" font-weight="700" text-anchor="middle">db:secret</text>
+    <text x="56" y="249" fill="#fbbf24" font-size="8.5" text-anchor="middle">0b1000 · SEC</text>
+
+    <!-- Derived plan nodes -->
+    <rect x="208" y="64" width="88" height="48" rx="9" fill="#0f2537" stroke="#34d399" stroke-width="1.6"/>
+    <text x="252" y="84" fill="#f8fafc" font-size="10.5" font-weight="700" text-anchor="middle">plan:ok</text>
+    <text x="252" y="99" fill="#6ee7b7" font-size="9" text-anchor="middle">P={0b0011}</text>
+
+    <rect x="208" y="178" width="88" height="48" rx="9" fill="#2c1017" stroke="#ef4444" stroke-width="1.6"/>
+    <text x="252" y="198" fill="#f8fafc" font-size="10.5" font-weight="700" text-anchor="middle">plan:exfil</text>
+    <text x="252" y="213" fill="#fca5a5" font-size="9" text-anchor="middle">P={0b1100}</text>
+
+    <!-- Gate verdicts -->
+    <rect x="328" y="69" width="66" height="38" rx="19" fill="#064e3b" stroke="#34d399" stroke-width="1.5"/>
+    <text x="361" y="92" fill="#a7f3d0" font-size="10.5" font-weight="800" text-anchor="middle">ALLOW</text>
+
+    <rect x="328" y="183" width="66" height="38" rx="19" fill="#7f1d1d" stroke="#ef4444" stroke-width="1.5"/>
+    <text x="361" y="206" fill="#fecaca" font-size="10.5" font-weight="800" text-anchor="middle">DENY</text>
+  </g>
+</svg>
